@@ -1,5 +1,7 @@
 # Code for "Copying is all you need: reproducing the Voynich manuscript by imitating a scribe"
 
+Preprint of the paper: <https://doi.org/10.5281/zenodo.25258711>
+
 Reference implementation of the procedure, the 19 statistics and the fit described in the paper.
 Pure Python 3.8 or newer, standard library only.
 
