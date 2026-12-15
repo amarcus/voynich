@@ -1,0 +1,89 @@
+{
+ "vowels": "aeiouy",
+ "insertable_vowels": "aeiou",
+ "insertable_consonants": "ptcdgbfmnlrsv",
+ "similar_pairs": [
+  [
+   "i",
+   "o"
+  ],
+  [
+   "a",
+   "i"
+  ],
+  [
+   "m",
+   "s"
+  ],
+  [
+   "a",
+   "o"
+  ],
+  [
+   "e",
+   "i"
+  ],
+  [
+   "a",
+   "u"
+  ],
+  [
+   "a",
+   "e"
+  ],
+  [
+   "e",
+   "m"
+  ],
+  [
+   "i",
+   "u"
+  ],
+  [
+   "e",
+   "s"
+  ],
+  [
+   "o",
+   "u"
+  ],
+  [
+   "e",
+   "u"
+  ],
+  [
+   "s",
+   "t"
+  ],
+  [
+   "e",
+   "o"
+  ],
+  [
+   "n",
+   "s"
+  ],
+  [
+   "n",
+   "r"
+  ],
+  [
+   "a",
+   "s"
+  ],
+  [
+   "d",
+   "s"
+  ],
+  [
+   "n",
+   "t"
+  ],
+  [
+   "m",
+   "r"
+  ]
+ ],
+ "repeated_letters": true,
+ "doubling_letters": "lisrfpcmtdn"
+}
