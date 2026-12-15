@@ -1,4 +1,4 @@
-# Code for "A Copying Scribe Without a Message"
+# Code for "Copying is all you need: reproducing the Voynich manuscript by imitating a scribe"
 
 Reference implementation of the procedure, the 19 statistics and the fit described in the paper.
 Pure Python 3.8 or newer, standard library only.
